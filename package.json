@@ -1,9 +1,5 @@
 {
   "name": "@MatanSalto/lab4",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/MatanSalto/lab4.git"
-  },
   "version": "7.7.7",
   "author": "Siddharth Barahalikar <barahalikar.siddharth@gmail.com>",
   "homepage": "https://www.linkedin.com/in/barahalikar-siddharth/",
